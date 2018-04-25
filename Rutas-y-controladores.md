@@ -1,1 +1,0 @@
-En esta página se definen las rutas que usará la aplicación, explicando el funcionamiento básico de éstas en Laravel.
