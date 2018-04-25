@@ -23,26 +23,7 @@ class Task extends Model
 
 ```
 
-Como vemos, la clase Task es muy simple. Simplemente extiende la clase Model de Eloquent. Por defecto, Laravel usa el nombre de la clase para el nombre de la tabla, siendo éste el plural de la clase, como veremos en el apartado [migración](#migración). En cuanto a la clave primaria, Laravel considera por defecto la columna _id_ como primaria. Tanto el nombre de la tabla como la columna de la clave primaria se pueden sobreescribir escribiendo el valor deseado en las propiedades correspondientes de la clase Task. Por ejemplo, si quisiesemos llamar a la tabla _tareas_ y que la clave primaria fuese _id_tarea_, deberíamos añadir lo siguiente a la clase:
-
-```php
-<?php
-
-namespace App;
-
-use Illuminate\Database\Eloquent\Model;
-
-class Task extends Model
-{
-    //Especifica que la tabla tareas es la correspondiente al modelo
-    protected $table = 'tareas';
-
-    //Especifica que la columna id_tarea es la correspondiente a la PK
-    protected $primaryKey = 'id_tarea';
-}
-```
-
-Para este ejemplo, mantendremos la nomenclatura que usa Laravel. Por lo tanto, no sobrescribiremos éstas propiedades.
+Como vemos, la clase Task es muy simple. Simplemente extiende la clase Model de Eloquent. Por defecto, Laravel usa el nombre de la clase para el nombre de la tabla, siendo éste el plural de la clase, como veremos en el apartado [migración](#migración). En cuanto a la clave primaria, Laravel considera por defecto la columna _id_ como primaria.
 
 # Migración
 Las migraciones nos permiten llevar un control de versiones de las tablas de la base de datos. La migración generada por el comando comentado anteriormente, nos genera una migración de tipo creación de tabla. En ella se define la estructura de la tabla como vemos a continuación:
