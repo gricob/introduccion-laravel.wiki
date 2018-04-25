@@ -132,6 +132,19 @@ Para crear la tabla que hemos definido en la migración del modelo _Task_, lanza
 ```bash
 php artisan migrate
 ```
+Si el comando se ha ejecutado satisfactoriamente, veremos algo así en el terminal.
 
-En la consola nos aparecerá algo así:
+```
+Migration table created successfully.
+Migrating: 2014_10_12_000000_create_users_table
+Migrated:  2014_10_12_000000_create_users_table
+Migrating: 2014_10_12_100000_create_password_resets_table
+Migrated:  2014_10_12_100000_create_password_resets_table
+Migrating: 2018_04_25_155930_create_tasks_table
+Migrated:  2018_04_25_155930_create_tasks_table
+```
 
+Como veis, se han creado 4 tablas: migrations, users, password_resets y tasks. 
+La tabla _migrations_ se encarga de gestionar la versión en la que se encuentra la base de datos.
+Las tablas _users_ y _password_resets_, son tablas que vienen definidas por defecto en Laravel y que podemos modificar libremente modificando sus ficheros de migración.
+Por último, la tabla _task_ es la que hemos definido nosotros en este apartado.
