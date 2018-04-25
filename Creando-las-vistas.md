@@ -1,0 +1,1 @@
+En esta página se crean las vistas de las que se compondrá la aplicación y se explican conceptos básicos de layouts con Laravel
